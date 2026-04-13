@@ -1,9 +1,8 @@
-# ENI-rep2
+# str
+name = 'Max'
+print(type(name))
 
-Repeat the task
-Any other change
-And more and more.
-
-Change in the branch task02
-
+#int - целое число
+age = 20
+print(type(age))
 
